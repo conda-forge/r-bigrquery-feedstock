@@ -1,4 +1,4 @@
-{% set version = "1.6.2" %}
+{% set version = "1.6.3" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/bigrquery_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/bigrquery/bigrquery_{{ version }}.tar.gz
-  sha256: 44236ae192279f6ffc2d0d816e00a4f32e022e263e6ea20ea968b882fab50a87
+  sha256: 292426b4e5a67207cbc6e06e2a1afcce00dd38f0c02e33c1e6920bd1a7ddc673
 
 build:
   number: 0

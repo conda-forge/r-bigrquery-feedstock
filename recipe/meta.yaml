@@ -3,7 +3,7 @@
 
 package:
   name: r-bigrquery
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 292426b4e5a67207cbc6e06e2a1afcce00dd38f0c02e33c1e6920bd1a7ddc673
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
